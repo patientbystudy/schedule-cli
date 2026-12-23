@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Python", "day": "Mon", "start": "09:00", "end": "10:30", "room": "101", "duration_min": 90},
+  {"id": 2, "title": "Algorithms", "day": "Mon", "start": "10:45", "end": "12:15", "room": "102", "duration_min": 90},
+  {"id": 3, "title": "Databases", "day": "Tue", "start": "13:00", "end": "14:30", "room": "204", "duration_min": 90},
+  {"id": 4, "title": "Networks", "day": "Wed", "start": "09:00", "end": "10:30", "room": "101", "duration_min": 90}
+]
